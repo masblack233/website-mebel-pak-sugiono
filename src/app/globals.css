@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+:root {
+  --background: #faf7f2;
+  --foreground: #231a14;
+  --surface: #ffffff;
+  --surface-warm: #f2ebe0;
+  --muted: #5c4b3e;
+  --border: #e3d7c6;
+  --wood: #8b4a24;
+  --wood-dark: #6f3a1b;
+  --whatsapp: #157a42;
+  --whatsapp-dark: #106034;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-surface-warm: var(--surface-warm);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-wood: var(--wood);
+  --color-wood-dark: var(--wood-dark);
+  --color-whatsapp: var(--whatsapp);
+  --color-whatsapp-dark: var(--whatsapp-dark);
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-fraunces), Georgia, serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+
+/* Fokus keyboard jelas untuk aksesibilitas WCAG 2.2 AA */
+:where(a, button, input, select, textarea, [tabindex]):focus-visible {
+  outline: 2px solid var(--wood);
+  outline-offset: 2px;
+}

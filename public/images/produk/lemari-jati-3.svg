@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <rect width="800" height="600" fill="#F6F1E9" />
+  <rect x="36" y="36" width="728" height="528" rx="16" fill="#FFFDF9" stroke="#E2D6C5" stroke-width="2" />
+  <text x="64" y="82" font-family="sans-serif" font-size="18" font-weight="700" fill="#231A14">Dimensi Teknis &amp; Detail Konstruksi</text>
+  <text x="64" y="106" font-family="sans-serif" font-size="13" fill="#5C4B3E">Lemari Pakaian 3 Pintu Kayu Jati Solid • Sistem Knock-Down Rapi</text>
+
+  <!-- Front blueprint -->
+  <g transform="translate(110, 150)">
+    <rect width="260" height="320" fill="#EFE4D4" stroke="#6B3E22" stroke-width="2.5" />
+    <line x1="86" y1="0" x2="86" y2="300" stroke="#6B3E22" stroke-width="1.5" />
+    <line x1="173" y1="0" x2="173" y2="300" stroke="#6B3E22" stroke-width="1.5" />
+    <line x1="0" y1="300" x2="260" y2="300" stroke="#6B3E22" stroke-width="1.5" />
+    <!-- Width dimension -->
+    <line x1="0" y1="348" x2="260" y2="348" stroke="#8B4A24" stroke-width="2" />
+    <line x1="0" y1="338" x2="0" y2="358" stroke="#8B4A24" stroke-width="2" />
+    <line x1="260" y1="338" x2="260" y2="358" stroke="#8B4A24" stroke-width="2" />
+    <text x="130" y="370" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#8B4A24">Lebar: 160 cm</text>
+    <!-- Height dimension -->
+    <line x1="-28" y1="0" x2="-28" y2="320" stroke="#8B4A24" stroke-width="2" />
+    <line x1="-38" y1="0" x2="-18" y2="0" stroke="#8B4A24" stroke-width="2" />
+    <line x1="-38" y1="320" x2="-18" y2="320" stroke="#8B4A24" stroke-width="2" />
+    <text x="-42" y="160" text-anchor="middle" transform="rotate(-90 -42 160)" font-family="sans-serif" font-size="14" font-weight="700" fill="#8B4A24">Tinggi: 200 cm</text>
+  </g>
+
+  <!-- Side depth blueprint -->
+  <g transform="translate(460, 150)">
+    <rect width="110" height="320" fill="#EFE4D4" stroke="#6B3E22" stroke-width="2.5" />
+    <line x1="0" y1="348" x2="110" y2="348" stroke="#8B4A24" stroke-width="2" />
+    <line x1="0" y1="338" x2="0" y2="358" stroke="#8B4A24" stroke-width="2" />
+    <line x1="110" y1="338" x2="110" y2="358" stroke="#8B4A24" stroke-width="2" />
+    <text x="55" y="370" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#8B4A24">Dalam: 55 cm</text>
+  </g>
+
+  <!-- Spec notes -->
+  <g transform="translate(460, 150)">
+    <text x="135" y="32" font-family="sans-serif" font-size="13" font-weight="700" fill="#231A14">Spesifikasi Konstruksi:</text>
+    <text x="135" y="60" font-family="sans-serif" font-size="12" fill="#5C4B3E">• Rangka jati solid 2,5 cm</text>
+    <text x="135" y="84" font-family="sans-serif" font-size="12" fill="#5C4B3E">• Handle tanam tanpa baut luar</text>
+    <text x="135" y="108" font-family="sans-serif" font-size="12" fill="#5C4B3E">• Engsel kuningan soft-close</text>
+    <text x="135" y="132" font-family="sans-serif" font-size="12" fill="#5C4B3E">• Bisa custom 2 atau 4 pintu</text>
+  </g>
+</svg>

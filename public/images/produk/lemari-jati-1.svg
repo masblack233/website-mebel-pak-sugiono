@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="wallBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F5EFE6" />
+      <stop offset="100%" stop-color="#EAE0D2" />
+    </linearGradient>
+    <linearGradient id="floorBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DFD2C0" />
+      <stop offset="100%" stop-color="#CFC0AA" />
+    </linearGradient>
+    <linearGradient id="teakBody" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#A86D3E" />
+      <stop offset="50%" stop-color="#8F572C" />
+      <stop offset="100%" stop-color="#76431E" />
+    </linearGradient>
+    <linearGradient id="teakSide" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6B3B1A" />
+      <stop offset="100%" stop-color="#532B10" />
+    </linearGradient>
+    <linearGradient id="teakDoor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#B17646" />
+      <stop offset="50%" stop-color="#9A5F32" />
+      <stop offset="100%" stop-color="#844D24" />
+    </linearGradient>
+    <filter id="softShadow" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="10" dy="14" stdDeviation="12" flood-color="#2A1A10" flood-opacity="0.18" />
+    </filter>
+  </defs>
+  <!-- Room backdrop -->
+  <rect width="800" height="470" fill="url(#wallBg)" />
+  <rect y="470" width="800" height="130" fill="url(#floorBg)" />
+  <line x1="0" y1="470" x2="800" y2="470" stroke="#C8B7A1" stroke-width="2" />
+  <!-- Subtle sunlight glow -->
+  <polygon points="0,0 320,0 200,470 0,470" fill="#FFFDF8" opacity="0.28" />
+  <!-- Floor shadow under wardrobe -->
+  <ellipse cx="410" cy="512" rx="220" ry="18" fill="#462C19" opacity="0.22" />
+  <!-- Wardrobe 3D perspective group -->
+  <g filter="url(#softShadow)">
+    <!-- Side depth panel -->
+    <polygon points="555,95 615,118 615,492 555,508" fill="url(#teakSide)" />
+    <!-- Top cornice -->
+    <polygon points="215,95 555,95 615,118 275,118" fill="#6F3F1D" opacity="0.2" />
+    <!-- Main front carcass -->
+    <rect x="215" y="95" width="340" height="413" rx="3" fill="url(#teakBody)" />
+    <!-- Plinth base -->
+    <rect x="223" y="478" width="324" height="30" fill="#5E3316" />
+    <!-- Three doors -->
+    <rect x="225" y="106" width="102" height="366" rx="2" fill="url(#teakDoor)" stroke="#633618" stroke-width="1.5" />
+    <rect x="334" y="106" width="102" height="366" rx="2" fill="url(#teakDoor)" stroke="#633618" stroke-width="1.5" />
+    <rect x="443" y="106" width="102" height="366" rx="2" fill="url(#teakDoor)" stroke="#633618" stroke-width="1.5" />
+    <!-- Vertical wood grain lines -->
+    <g stroke="#6C3B1A" stroke-width="1" opacity="0.22">
+      <line x1="248" y1="112" x2="248" y2="466" />
+      <line x1="278" y1="112" x2="278" y2="466" />
+      <line x1="305" y1="112" x2="305" y2="466" />
+      <line x1="358" y1="112" x2="358" y2="466" />
+      <line x1="388" y1="112" x2="388" y2="466" />
+      <line x1="414" y1="112" x2="414" y2="466" />
+      <line x1="466" y1="112" x2="466" y2="466" />
+      <line x1="494" y1="112" x2="494" y2="466" />
+      <line x1="522" y1="112" x2="522" y2="466" />
+    </g>
+    <!-- Carved recessed handles -->
+    <rect x="311" y="256" width="8" height="62" rx="4" fill="#4D2710" />
+    <rect x="342" y="256" width="8" height="62" rx="4" fill="#4D2710" />
+    <rect x="451" y="256" width="8" height="62" rx="4" fill="#4D2710" />
+    <!-- Subtle leg blocks -->
+    <rect x="228" y="505" width="22" height="10" rx="2" fill="#4A2710" />
+    <rect x="520" y="505" width="22" height="10" rx="2" fill="#4A2710" />
+    <polygon points="593,492 611,488 611,498 593,502" fill="#3D1F0C" />
+  </g>
+  <!-- Clean architectural dimension badge -->
+  <g transform="translate(46, 46)">
+    <rect width="204" height="58" rx="10" fill="#FFFDF9" fill-opacity="0.92" stroke="#D8C8B4" />
+    <text x="16" y="25" font-family="sans-serif" font-size="12" font-weight="700" fill="#6B3E22">LEMARI 3 PINTU JATI</text>
+    <text x="16" y="44" font-family="sans-serif" font-size="12" fill="#5C4B3E">Ilustrasi Proporsi • 160 x 55 x 200 cm</text>
+  </g>
+</svg>

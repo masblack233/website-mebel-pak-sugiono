@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <rect width="800" height="600" fill="#F6F1E9" />
+  <rect x="36" y="36" width="728" height="528" rx="16" fill="#FFFDF9" stroke="#E2D6C5" stroke-width="2" />
+  <text x="64" y="82" font-family="sans-serif" font-size="18" font-weight="700" fill="#231A14">Tata Ruang Interior Lemari 3 Pintu (Tampak Terbuka)</text>
+  <text x="64" y="106" font-family="sans-serif" font-size="13" fill="#5C4B3E">Pembagian kompartemen gantung, rak lipat fleksibel, dan laci bawah</text>
+
+  <!-- Wardrobe open cross-section -->
+  <g transform="translate(150, 140)">
+    <!-- Outer frame -->
+    <rect width="500" height="360" rx="4" fill="#784520" />
+    <!-- Interior cavities -->
+    <rect x="14" y="14" width="308" height="320" fill="#CFA478" />
+    <rect x="334" y="14" width="152" height="320" fill="#CFA478" />
+    <!-- Left & Center hanging section -->
+    <rect x="26" y="66" width="284" height="10" rx="5" fill="#5A3317" />
+    <text x="168" y="48" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="600" fill="#3D2210">Area Gantung Panjang (100 cm)</text>
+    <!-- Stylized hangers -->
+    <path d="M70,76 L50,104 L90,104 Z" fill="none" stroke="#5A3317" stroke-width="3" />
+    <path d="M130,76 L110,104 L150,104 Z" fill="none" stroke="#5A3317" stroke-width="3" />
+    <path d="M190,76 L170,104 L210,104 Z" fill="none" stroke="#5A3317" stroke-width="3" />
+    <!-- Bottom drawer in hanging side -->
+    <rect x="22" y="256" width="292" height="70" rx="2" fill="#A66B3E" stroke="#633618" stroke-width="2" />
+    <rect x="142" y="284" width="52" height="8" rx="4" fill="#4D2710" />
+    <text x="168" y="314" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#FFFDF9">Laci Simpan Dalam</text>
+
+    <!-- Right shelving section -->
+    <rect x="334" y="88" width="152" height="10" fill="#8C5329" />
+    <rect x="334" y="168" width="152" height="10" fill="#8C5329" />
+    <rect x="334" y="248" width="152" height="10" fill="#8C5329" />
+    <text x="410" y="56" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="600" fill="#3D2210">4 Susun Rak</text>
+    <text x="410" y="135" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#3D2210">Pakaian Lipat</text>
+    <text x="410" y="214" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#3D2210">Sekat Bisa Atur</text>
+    <text x="410" y="295" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#3D2210">Tas / Sprei</text>
+  </g>
+</svg>
