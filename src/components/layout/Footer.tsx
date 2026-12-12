@@ -116,7 +116,7 @@ export function Footer() {
             © {tahunSekarang} {profilUsaha.nama}. Seluruh hak cipta dilindungi.
           </p>
           <p>
-            Catatan: Data alamat, kontak, dan testimoni saat ini berupa contoh siap pakai sebelum pengisian data asli usaha.
+            Catatan: Jam buka, sebagian rincian layanan, dan testimoni masih berupa contoh sebelum peluncuran final.
           </p>
         </div>
       </div>

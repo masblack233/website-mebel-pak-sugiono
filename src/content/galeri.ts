@@ -25,7 +25,7 @@ export const daftarGaleri: ItemGaleri[] = [
     id: "galeri-2",
     judul: "Pengerjaan Serut Halus & Sambungan di Bengkel",
     kategori: "Proses Bengkel",
-    lokasi: "Bengkel Tahunan, Jepara",
+    lokasi: "Bengkel Kemiri, Gunungkidul",
     jenisKayu: "Jati Kering Oven",
     deskripsi:
       "Setiap daun meja diserut dan diperiksa kerataannya secara manual sebelum masuk tahap pengamplasan tiga tingkat dan pelapisan finishing.",
@@ -58,7 +58,7 @@ export const daftarGaleri: ItemGaleri[] = [
     id: "galeri-5",
     judul: "Detail Anyaman Rotan & Sambungan Lengan Kursi",
     kategori: "Detail Produk",
-    lokasi: "Bengkel Tahunan, Jepara",
+    lokasi: "Bengkel Kemiri, Gunungkidul",
     jenisKayu: "Jati & Rotan",
     deskripsi:
       "Anyaman rotan alami ditarik kencang pada bingkai kayu jati dan dikunci pasak kayu halus tanpa paku terlihat.",
@@ -69,7 +69,7 @@ export const daftarGaleri: ItemGaleri[] = [
     id: "galeri-6",
     judul: "Serat Alami Papan Utuh Kayu Trembesi",
     kategori: "Detail Produk",
-    lokasi: "Bengkel Tahunan, Jepara",
+    lokasi: "Bengkel Kemiri, Gunungkidul",
     jenisKayu: "Trembesi (Suar) Utuh",
     deskripsi:
       "Pelapisan matte oil mempertahankan karakter urat kayu trembesi tanpa rasa lengket dan tetap terlindungi dari tumpahan minuman.",

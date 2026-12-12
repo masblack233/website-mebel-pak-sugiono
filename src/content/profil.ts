@@ -20,7 +20,7 @@ export type ProfilUsaha = {
   }[];
   teleponTampil: string;
   teleponHref: string;
-  whatsappNomor: string; // Format internasional tanpa +, mis. 6281234567890
+  whatsappNomor: string; // Format internasional tanpa +, mis. 6281229976417
   email: string;
   mediaSosial: {
     instagram: string;
@@ -50,27 +50,27 @@ export const profilUsaha: ProfilUsaha = {
   tagline: "Kriya Kayu Solid Alami, Dikerjakan dengan Teliti dari Bengkel Sendiri",
   deskripsiSingkat:
     "Pengrajin mebel kayu jati, mahoni, dan trembesi solid untuk rumah tinggal, kafe, dan proyek interior. Menerima pesanan standar maupun ukuran custom.",
-  kota: "Jepara",
-  provinsi: "Jawa Tengah",
+  kota: "Gunungkidul",
+  provinsi: "DI Yogyakarta",
   tahunBerdiri: 2008,
   spesialisasi: "Kayu Jati, Mahoni, & Trembesi Solid",
   alamatLengkap:
-    "Jl. Raya Tahunan – Ngabul KM 4, Kec. Tahunan, Kab. Jepara, Jawa Tengah 59451 (Contoh Alamat Bengkel)",
+    "WHJF+WX6 Kemiri, Gunungkidul Regency, Special Region of Yogyakarta",
   googleMapsEmbedUrl:
-    "https://www.google.com/maps?q=-6.6177,110.6788&z=14&output=embed",
-  googleMapsLink: "https://maps.google.com/?q=-6.6177,110.6788",
+    "https://www.google.com/maps?q=-8.0677003,110.5748857&z=16&output=embed",
+  googleMapsLink: "https://maps.google.com/?q=-8.0677003,110.5748857",
   koordinat: {
-    lat: -6.6177,
-    lng: 110.6788,
+    lat: -8.0677003,
+    lng: 110.5748857,
   },
   jamBuka: [
     { hari: "Senin – Sabtu", jam: "08.00 – 17.00 WIB" },
     { hari: "Minggu & Hari Libur", jam: "Dengan janji temu via WhatsApp" },
   ],
-  teleponTampil: "0812-3456-7890 (Contoh)",
-  teleponHref: "tel:+6281234567890",
+  teleponTampil: "+62 812-2997-6417",
+  teleponHref: "tel:+6281229976417",
   whatsappNomor:
-    process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "6281234567890",
+    process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "6281229976417",
   email: "bengkel@mebelpaksugiono.id",
   mediaSosial: {
     instagram: "https://instagram.com/mebelpaksugiono",
@@ -90,7 +90,7 @@ export const profilUsaha: ProfilUsaha = {
     ringkasan:
       "Pengiriman aman dengan pelindung kardus tebal & karung goni khusus mebel dari bengkel ke rumah Anda.",
     area: [
-      "Jawa Tengah & DIY: armada pikap bengkel langsung (1–2 hari setelah selesai).",
+      "DIY & Jawa Tengah: armada pikap bengkel langsung (1–2 hari setelah selesai).",
       "Jabodetabek, Jawa Barat, & Jawa Timur: ekspedisi khusus mebel terpercaya (2–4 hari).",
       "Luar Jawa: pengemasan peti kayu + kargo darat/laut dengan konfirmasi ongkos di awal.",
     ],
